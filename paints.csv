@@ -1,0 +1,101 @@
+SW code,Paint name,HEX,LRV,Suggested sample check,Source
+SW 7008,Alabaster,#EDEAE0,82.215,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7008
+SW 7551,Greek Villa,#F0ECE2,84.223,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7551
+SW 7042,Shoji White,#E6DFD3,74.345,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7042
+SW 7012,Creamy,#EFE8DB,81.191,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7012
+SW 7005,Pure White,#EDECE6,83.957,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7005
+SW 7004,Snowbound,#EDEAE5,82.771,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7004
+SW 6385,Dover White,#F0EADC,82.52,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6385
+SW 7029,Agreeable Gray,#D1CBC1,60.386,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7029
+SW 7036,Accessible Beige,#D1C7B8,57.67,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7036
+SW 7015,Repose Gray,#CCC9C0,58.22,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7015
+SW 7043,Worldly Gray,#CEC6BB,57.238,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7043
+SW 7016,Mindful Gray,#BCB7AD,47.698,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7016
+SW 7030,Anew Gray,#BFB6AA,47.396,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7030
+SW 9166,Drift of Mist,#DCD8D0,69.14,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW9166
+SW 9165,Gossamer Veil,#D3CEC4,61.829,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW9165
+SW 7631,City Loft,#DFDAD1,70.468,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7631
+SW 7632,Modern Gray,#D6CEC3,62.477,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7632
+SW 7570,Egret White,#DFD9CF,69.642,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7570
+SW 6071,Popular Gray,#D4CCC3,61.114,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6071
+SW 7044,Amazing Gray,#BEB5A9,46.887,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7044
+SW 7050,Useful Gray,#CFCABD,59.103,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7050
+SW 7010,White Duck,#E5DFD2,74.005,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7010
+SW 0055,Light French Gray,#C2C0BB,52.625,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW0055
+SW 6073,Perfect Greige,#B7AB9F,41.654,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6073
+SW 7006,Extra White,#EEEFEA,85.861,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7006
+SW 7014,Eider White,#E2DED8,73.219,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7014
+SW 7064,Passive,#CBCCC9,59.885,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7064
+SW 7647,Crushed Ice,#D6D3CC,65.536,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7647
+SW 7641,Colonnade Gray,#C6C0B6,53.042,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7641
+SW 7022,Alpaca,#CCC5BD,56.529,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7022
+SW 9130,Evergreen Fog,#95978A,30.402,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW9130
+SW 6204,Sea Salt,#CDD2CA,63.233,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6204
+SW 6208,Pewter Green,#5E6259,11.826,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6208
+SW 6178,Clary Sage,#ACAD97,40.959,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6178
+SW 6194,Basil,#626E60,14.684,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6194
+SW 6177,Softened Green,#BBBCA7,49.236,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6177
+SW 6207,Retreat,#7A8076,20.869,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6207
+SW 6186,Dried Thyme,#7B8070,20.782,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6186
+SW 6244,Naval,#2F3D4C,4.458,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6244
+SW 9141,Waterloo,#536872,12.972,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW9141
+SW 7602,Indigo Batik,#3E5063,7.618,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7602
+SW 6211,Rainwashed,#C2CDC5,59.055,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6211
+SW 6220,Interesting Aqua,#9BAFB2,40.888,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6220
+SW 9152,Let it Rain,#979FA5,34.288,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW9152
+SW 7048,Urbane Bronze,#54504A,8.121,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7048
+SW 7069,Iron Ore,#434341,5.55,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7069
+SW 6258,Tricorn Black,#2F2F30,2.849,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6258
+SW 7018,Dovetail,#908A83,25.769,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7018
+SW 7019,Gauntlet Gray,#78736E,17.428,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7019
+SW 6148,Wool Skein,#D9CFBA,62.754,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW6148
+SW 7636,Origami White,#E5E2DA,75.999,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7636
+SW 9074,Gentle Grape,#908A9B,26.421,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW9074
+SW 7003,Toque White,#E7E2DA,76.093,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7003
+SW 7002,Downy,#EFE8DD,81.187,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7002
+SW 7001,Marshmallow,#EEE9E0,81.726,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7001
+SW 7000,Ibis White,#F2ECE6,84.425,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7000
+SW 7007,Ceiling Bright White,#E9EBE7,82.528,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7007
+SW 7009,Pearly White,#E8E3D9,77.327,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7009
+SW 7011,Natural Choice,#E3DED0,72.947,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7011
+SW 7013,Ivory Lace,#ECE5D8,78.79,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7013
+SW 7017,Dorian Gray,#ACA79E,38.723,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7017
+SW 7020,Black Fox,#4F4842,6.738,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7020
+SW 7021,Simple White,#DFD9D2,69.82,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7021
+SW 7023,Requisite Gray,#B9B2A9,44.873,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7023
+SW 7024,Functional Gray,#ABA39A,37.012,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7024
+SW 7025,Backdrop,#867A6F,20.247,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7025
+SW 7026,Griffin,#6F6459,13.116,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7026
+SW 7027,Hickory Smoke,#564537,6.56,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7027
+SW 7028,Incredible White,#E3DED7,73.576,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7028
+SW 7031,Mega Greige,#ADA295,36.751,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7031
+SW 7032,Warm Stone,#887B6C,20.445,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7032
+SW 7033,Brainstorm Bronze,#74685A,14.452,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7033
+SW 7034,Status Bronze,#5C4D3C,7.959,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7034
+SW 7035,Aesthetic White,#E3DDD3,73.097,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7035
+SW 7037,Balanced Beige,#C0B2A2,45.6,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7037
+SW 7038,Tony Taupe,#B1A290,37.198,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7038
+SW 7039,Virtual Taupe,#8A7A6A,20.32,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7039
+SW 7040,Smokehouse,#716354,13.033,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7040
+SW 7041,Van Dyke Brown,#564536,6.547,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7041
+SW 7045,Intellectual Gray,#A8A093,35.739,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7045
+SW 7046,Anonymous,#817A6E,19.648,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7046
+SW 7047,Porpoise,#6B645B,12.953,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7047
+SW 7049,Nuance,#E2E0D6,74.277,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7049
+SW 7051,Analytical Gray,#BFB6A7,47.474,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7051
+SW 7052,Gray Area,#AFA696,38.646,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7052
+SW 7053,Adaptive Shade,#867E70,21.239,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7053
+SW 7054,Oak Leaf Brown,#645A4B,10.456,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7054
+SW 7055,Enduring Bronze,#554C3E,7.454,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7055
+SW 7056,Reserved White,#E0E0D9,74.078,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7056
+SW 7057,Silver Strand,#C8CBC4,58.971,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7057
+SW 7058,Magnetic Gray,#B2B5AF,45.813,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7058
+SW 7059,Unusual Gray,#A3A7A0,38.068,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7059
+SW 7060,Attitude Gray,#7C7D75,20.195,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7060
+SW 7061,Night Owl,#63655F,12.823,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7061
+SW 7062,Rock Bottom,#484C49,7.035,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7062
+SW 7063,Nebulous White,#DEDFDC,73.715,Compare against trim in indirect daylight,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7063
+SW 7065,Argos,#BDBDB7,50.583,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7065
+SW 7066,Gray Matters,#A7A8A2,38.665,Compare next to flooring at noon and dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7066
+SW 7067,Cityscape,#7F817E,21.781,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7067
+SW 7068,Grizzle Gray,#636562,12.835,Check the darkest corner at dusk,https://api.sherwin-williams.com/shared-color-service/color/byColorNumber/SW7068
